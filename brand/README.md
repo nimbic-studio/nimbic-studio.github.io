@@ -24,6 +24,8 @@ on a charcoal tile. SVGs are the masters; the PNGs are exports of them.
 | `nimbic-mark-192.png`, `nimbic-mark-180.png` | Android / iOS home-screen icons |
 | `nimbic-mark-32.png` | Favicon fallback |
 | `nimbic-social.png` | 1200x630 link-preview image (Open Graph) |
+| `nimbic-youtube-banner.png` | 2560x1440 YouTube channel banner: the dark logo and "Small games and apps · made by one person", all inside the 1546x423 area phones show |
+| `nimbic-youtube-avatar.png` | 800x800 YouTube profile picture: the mark on a square charcoal tile (YouTube crops it to a circle, the dot stays inside) |
 
 ## Rules
 
