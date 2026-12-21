@@ -103,6 +103,8 @@ section { padding: 72px 0 0; }
 
 .cta { margin: 80px 0 0; padding: 40px; text-align: center; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; }
 .cta .stores { justify-content: center; margin-top: 20px; }
+.follow { margin: 20px 0 0; }
+.follow a { display: inline-flex; align-items: center; gap: 10px; }
 
 footer { margin-top: 72px; border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: .9rem; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
